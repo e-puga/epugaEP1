@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="epugaEP1.Views.Resumen"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Resumen">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+
+            <Label
+                HorizontalOptions="End"
+                Text="Usuario conectado"
+                TextColor="White"
+                VerticalOptions="End" />
+
+
+            <Label
+                FontSize="22"
+                HorizontalOptions="Center"
+                Text="RESUMEN"
+                TextColor="Blue"
+                VerticalOptions="Center" />
+
+
+            <Grid
+                ColumnSpacing="10"
+                MaximumWidthRequest="500"
+                RowSpacing="10">
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="3*" />
+                    <ColumnDefinition Width="3*" />
+                    <ColumnDefinition Width="3*" />
+                </Grid.ColumnDefinitions>
+
+
+                <Label
+                    Grid.Row="0"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="Nombre" />
+
+                <Label
+                    x:Name="lblNombre"
+                    Grid.Row="0"
+                    Grid.Column="1"
+                    FontSize="16" />
+
+
+                <Label
+                    Grid.Row="1"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="Apellido  " />
+
+
+                <Label
+                    x:Name="lblApellido"
+                    Grid.Row="1"
+                    Grid.Column="1"
+                    FontSize="16" />
+
+                <Label
+                    Grid.Row="2"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="VA" />
+
+                <Label
+                    x:Name="lblVA"
+                    Grid.Row="2"
+                    Grid.Column="1"
+                    FontSize="16" />
+
+                <Label
+                    Grid.Row="3"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="Fecha" />
+
+                <Label
+                    x:Name="lblFecha"
+                    Grid.Row="3"
+                    Grid.Column="1"
+                    FontSize="16" />
+                <Label
+                    Grid.Row="4"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="Ciudad" />
+                <Label
+                    x:Name="lblCiudad"
+                    Grid.Row="4"
+                    Grid.Column="1"
+                    FontSize="16" />
+
+                <Label
+                    Grid.Row="5"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="Monto Inicial" />
+
+                <Label
+                    x:Name="lblMontoInicial"
+                    Grid.Row="5"
+                    Grid.Column="1"
+                    FontSize="16" />
+
+
+                <Label
+                    Grid.Row="6"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="Cuota mensual" />
+
+                <Label
+                    x:Name="lblCuotaMensual"
+                    Grid.Row="6"
+                    Grid.Column="1"
+                    FontSize="16" />
+
+
+                <Label
+                    Grid.Row="7"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="Pago Total" />
+                <Label
+                    x:Name="lblPagoTotal"
+                    Grid.Row="7"
+                    Grid.Column="1"
+                    FontSize="16" />
+
+            </Grid>
+
+
+            <Button
+                x:Name="btnCerrarSesion"
+                Grid.Row="3"
+                Grid.Column="0"
+                Clicked="btnCerrarSesion_Clicked"
+                MaximumHeightRequest="200"
+                Text="Cerrar Sesion" />
+        </VerticalStackLayout>
+
+    </ScrollView>
+</ContentPage>

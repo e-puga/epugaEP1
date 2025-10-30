@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="epugaEP1.Views.Registro"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <ScrollView>
+
+        <VerticalStackLayout Padding="20" Spacing="20">
+
+
+            <Label
+                x:Name="lblUsuarioConectado"
+                HorizontalOptions="End"
+                Text="Usuario conectado"
+                TextColor="White"
+                VerticalOptions="End" />
+            <Label
+                FontSize="22"
+                HorizontalOptions="Center"
+                Text="REGISTRO"
+                TextColor="Blue"
+                VerticalOptions="Center" />
+
+
+            <Grid
+                ColumnSpacing="10"
+                MaximumWidthRequest="500"
+                RowSpacing="10">
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="3*" />
+                    <ColumnDefinition Width="3*" />
+                    <ColumnDefinition Width="3*" />
+                </Grid.ColumnDefinitions>
+
+
+                <Label
+                    Grid.Row="0"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="NOMBRE" />
+
+                <Entry
+                    x:Name="txtNombre"
+                    Grid.Row="1"
+                    Grid.Column="0"
+                    Placeholder="NOMBRE" />
+
+                <Label
+                    Grid.Row="0"
+                    Grid.Column="1"
+                    FontSize="16"
+                    Text="APELLIDO" />
+
+                <Entry
+                    x:Name="txtApellido"
+                    Grid.Row="1"
+                    Grid.Column="1"
+                    Placeholder="APELLIDO" />
+
+                <Label
+                    Grid.Row="0"
+                    Grid.Column="2"
+                    FontSize="16"
+                    Text="Voltiamperio VA" />
+
+                <Picker
+                    x:Name="pckVoltiamperio"
+                    Grid.Row="1"
+                    Grid.Column="2"
+                    MaximumWidthRequest="100">
+                    <Picker.Items>
+                        <x:String>500</x:String>
+                        <x:String>750</x:String>
+                        <x:String>1000</x:String>
+                    </Picker.Items>
+                </Picker>
+
+            </Grid>
+
+            <Grid
+                ColumnSpacing="10"
+                MaximumWidthRequest="500"
+                RowSpacing="10">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="3*" />
+                    <ColumnDefinition Width="3*" />
+                </Grid.ColumnDefinitions>
+
+                <Label
+                    Grid.Row="0"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="FECHA" />
+
+                <DatePicker
+                    x:Name="dtaFecha"
+                    Grid.Row="0"
+                    Grid.Column="1"
+                    Format="dd/MM/yyyy" />
+
+                <Label
+                    Grid.Row="1"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="CIUDAD" />
+
+                <Picker
+                    x:Name="pckCiudad"
+                    Grid.Row="1"
+                    Grid.Column="1">
+                    <Picker.Items>
+                        <x:String>Quito</x:String>
+                        <x:String>Cuenca</x:String>
+                        <x:String>Guayaquil</x:String>
+                    </Picker.Items>
+                </Picker>
+
+                <Label
+                    x:Name="lblMontoInicial"
+                    Grid.Row="2"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="Monto Incial" />
+
+                <Entry
+                    x:Name="txtMontoInicial"
+                    Grid.Row="2"
+                    Grid.Column="1"
+                    Placeholder="Monto Inicial" />
+
+                <Button
+                    x:Name="btnCalcularPagoInicial"
+                    Grid.Row="3"
+                    Grid.Column="0"
+                    Clicked="btnCalcularPagoInicial_Clicked"
+                    MaximumHeightRequest="500"
+                    Text="Calcular Pago Mensual" />
+
+                <Entry
+                    x:Name="txtCalculoPagoInicial"
+                    Grid.Row="3"
+                    Grid.Column="1" />
+            </Grid>
+
+            <Button
+                x:Name="btnVerResumen"
+                Grid.Row="3"
+                Grid.Column="0"
+                Clicked="btnVerResumen_Clicked"
+                MaximumHeightRequest="500"
+                Text="Ver Resumen" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

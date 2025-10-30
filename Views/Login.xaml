@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="epugaEP1.Views.Login"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="Login">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="25" Spacing="20">
+            <Label
+                HorizontalOptions="Center"
+                Text="LOGIN"
+                TextColor="Red"
+                VerticalOptions="Center" />
+
+            <Image MaximumHeightRequest="100" Source="login_uisrael.jpg" />
+
+            <Grid
+                ColumnSpacing="10"
+                MaximumWidthRequest="500"
+                RowSpacing="10">
+
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                    <RowDefinition Height="Auto" />
+                </Grid.RowDefinitions>
+
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="3*" />
+                    <ColumnDefinition Width="3*" />
+                </Grid.ColumnDefinitions>
+
+
+                <Label
+                    Grid.Row="0"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="Usuario" />
+
+                <Entry
+                    x:Name="txtUsuario"
+                    Grid.Row="0"
+                    Grid.Column="1"
+                    Placeholder="Ingresa tu usuario" />
+
+                <Label
+                    Grid.Row="1"
+                    Grid.Column="0"
+                    FontSize="16"
+                    Text="Password" />
+
+                <Entry
+                    x:Name="txtContrasenia"
+                    Grid.Row="1"
+                    Grid.Column="1"
+                    IsPassword="True"
+                    Placeholder="Ingresa tu contraseña" />
+
+                <Button
+                    x:Name="btnIniciarSesion"
+                    Grid.Row="2"
+                    Grid.Column="0"
+                    Clicked="btnIniciarSesion_Clicked"
+                    MaximumHeightRequest="100"
+                    Text="Iniciar Sesion" />
+
+                <Button
+                    x:Name="btnAcercaDe"
+                    Grid.Row="2"
+                    Grid.Column="1"
+                    Clicked="btnAcercaDe_Clicked"
+                    MaximumHeightRequest="100"
+                    Text="Acerca de" />
+
+            </Grid>
+
+        </VerticalStackLayout>
+
+    </ScrollView>
+</ContentPage>
